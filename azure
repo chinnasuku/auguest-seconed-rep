@@ -11,3 +11,6 @@ public class QuotientRemainder {
     System.out.println("Remainder = " + remainder);
   }
 }
+25 / 4 // results 6.5
+// convert 6.5 to integer
+// output will be 6
